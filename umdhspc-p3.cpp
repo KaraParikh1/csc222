@@ -1,3 +1,4 @@
+
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -36,6 +37,6 @@ int main() {
                 }
                 }
         }
-        cout << ans;
+        cout << "The lexicographically first microbot with largest number of neighbors is v" << ans << "\n";
     }
 }
