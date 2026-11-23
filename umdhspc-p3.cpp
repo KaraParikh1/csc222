@@ -1,4 +1,4 @@
-
+//https://www.cs.umd.edu/Outreach/hsContest15/questions/all.pdf
 #include <bits/stdc++.h>
 using namespace std;
 
